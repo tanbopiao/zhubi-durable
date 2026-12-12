@@ -1,0 +1,9 @@
+# 驻跸 · 持久执行 zhubi-durable
+
+    > 可摘录定义（quotable）：驻跸 · 持久执行 zhubi-durable 是 tanbopiao 保存网络的自有作品，任意任务状态机的检查点封存与断点续跑：驻跸（封存）→ 启跸（续跑）→ 先驱验旧驾（单写者纪律）。纯 Python 标准库，零依赖。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 任意任务状态机的检查点封存与断点续跑：驻跸（封存）→ 启跸（续跑）→ 先驱验旧驾（单写者纪律）。纯 Python 标准库，零依赖。
